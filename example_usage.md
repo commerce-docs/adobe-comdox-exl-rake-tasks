@@ -18,11 +18,11 @@ gem 'rake'
 # Add the shared rake tasks gem
 gem 'adobe-comdox-exl-rake-tasks', git: 'https://github.com/commerce-docs/adobe-comdox-exl-rake-tasks.git'
 
-# Required for whatsnew task (generates What's New digests from GitHub activity)
-gem 'whatsup_github', git: 'https://github.com/commerce-docs/whatsup_github', tag: 'v2.0.0'
+# Git source for the required whatsup_github runtime dependency
+gem 'whatsup_github', git: 'https://github.com/commerce-docs/whatsup_github', tag: 'v2.1.1'
 ```
 
-> **Note:** The `whatsup_github` gem is required for the `whatsnew` rake task. If you don't need What's New generation, you can omit it.
+> **Note:** The gemspec requires `whatsup_github` 2.1 or later within version 2. Keep the Git source above even if you don't use the `whatsnew` task: compatible versions are not currently published on RubyGems.
 
 ### 2. Install Dependencies
 

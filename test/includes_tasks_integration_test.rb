@@ -25,7 +25,6 @@
 
 require_relative 'integration_test_helper'
 
-# rubocop:disable Metrics/ClassLength, Metrics/MethodLength
 class IncludesTasksIntegrationTest < Minitest::Test
   include IntegrationTestHelper
 
@@ -640,4 +639,3 @@ class IncludesTasksIntegrationTest < Minitest::Test
     system('git', *, out: File::NULL, err: File::NULL)
   end
 end
-# rubocop:enable Metrics/ClassLength, Metrics/MethodLength

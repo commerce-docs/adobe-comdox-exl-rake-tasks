@@ -23,6 +23,7 @@ Gem::Specification.new do |spec|
   spec.executables   = spec.files.grep(%r{\Aexe/}) { |f| File.basename(f) }
   spec.require_paths = ['lib']
 
+  spec.add_dependency 'bigdecimal', '>= 3.1', '< 5.0'
   spec.add_dependency 'colorator', '~> 1.1'
   spec.add_dependency 'date', '~> 3.3'
   spec.add_dependency 'image_optim', '~> 0.31'
@@ -31,8 +32,8 @@ Gem::Specification.new do |spec|
   spec.add_dependency 'mini_magick', '~> 5.1'
   spec.add_dependency 'rake', '~> 13.0'
   spec.add_dependency 'tzinfo', '~> 2.0'
+  spec.add_dependency 'whatsup_github', '~> 2.1'
   spec.add_dependency 'yaml', '~> 0.3'
-  # whatsup_github is specified in Gemfile with git source
 
   spec.add_development_dependency 'bundler', '~> 2.0'
   spec.add_development_dependency 'minitest', '~> 5.27'

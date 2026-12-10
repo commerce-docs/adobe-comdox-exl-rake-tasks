@@ -32,8 +32,6 @@ require 'date'
 require 'tzinfo'
 require 'English'
 
-# rubocop:disable Metrics/ModuleLength
-
 # Helper methods for include management tasks
 module IncludesTasksHelper
   RELATIONSHIPS_FILE = 'include-relationships.yml'
@@ -434,8 +432,6 @@ module IncludesTasksHelper
     offset && (offset + 1)
   end
 end
-# rubocop:enable Metrics/ModuleLength
-
 namespace :includes do
   desc 'Maintain include-relationships.yml by discovering include relationships in markdown files.'
   task :maintain_relationships do
