@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - **Dependencies** - Refreshed compatible runtime and development dependencies and updated the `whatsup_github` pin to `v2.1.1`; retained Minitest 5 and Jekyll's Liquid 4 requirement
+- **Dependencies** - Declared `whatsup_github` (`~> 2.1`) as a required runtime dependency; consuming repositories must keep its Git source because compatible versions are not published on RubyGems
 
 ### Fixed
 

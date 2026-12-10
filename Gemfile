@@ -5,7 +5,7 @@ source 'https://rubygems.org'
 # Specify your gem's dependencies in adobe-comdox-exl-rake-tasks.gemspec
 gemspec
 
-# Runtime dependencies with git sources (can't be specified in gemspec)
+# Select the Git source for the whatsup_github runtime dependency.
 gem 'whatsup_github', git: 'https://github.com/commerce-docs/whatsup_github', tag: 'v2.1.1'
 
 # Additional dependencies for development and testing

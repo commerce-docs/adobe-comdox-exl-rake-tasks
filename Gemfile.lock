@@ -24,6 +24,7 @@ PATH
       mini_magick (~> 5.1)
       rake (~> 13.0)
       tzinfo (~> 2.0)
+      whatsup_github (~> 2.1)
       yaml (~> 0.3)
 
 GEM
