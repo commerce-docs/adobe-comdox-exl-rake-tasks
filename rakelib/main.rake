@@ -135,9 +135,9 @@ module RenderTaskHelper
   end
 
   def self.verify_jekyll_installed
-    return if system('bundle exec jekyll --version > /dev/null 2>&1')
+    return if system('bundle', 'exec', 'jekyll', '--version', out: File::NULL)
 
-    abort 'Error: Jekyll is required for the render task. Add "gem \'jekyll\'" to your Gemfile.'.red
+    abort 'Error: Jekyll could not start. See the command output above for the underlying error.'.red
   end
 
   def self.run_jekyll_build

@@ -158,6 +158,10 @@ Jekyll builds into `./_site`, and rendered files from `./_site/templated` are
 copied to the detected destination. Both build paths remain relative to the
 current Jekyll helper directory.
 
+The gem includes Jekyll and its `bigdecimal` runtime requirement for Ruby 3.4
+and later. If Jekyll cannot start, the task preserves its error output to help
+identify missing dependencies or other startup failures.
+
 ### Upgrading from 0.5.0
 
 - Run `render` from the directory containing the Jekyll site, such as `_jekyll/`

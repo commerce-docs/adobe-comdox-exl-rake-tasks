@@ -23,6 +23,7 @@ Gem::Specification.new do |spec|
   spec.executables   = spec.files.grep(%r{\Aexe/}) { |f| File.basename(f) }
   spec.require_paths = ['lib']
 
+  spec.add_dependency 'bigdecimal', '>= 3.1', '< 5.0'
   spec.add_dependency 'colorator', '~> 1.1'
   spec.add_dependency 'date', '~> 3.3'
   spec.add_dependency 'image_optim', '~> 0.31'

@@ -168,6 +168,38 @@ class RenderTaskHelperTest < Minitest::Test
     refute file_exists?('help/_includes/templated/example.md')
   end
 
+  def test_jekyll_check_preserves_startup_diagnostics
+    command = lambda do |*args, **options|
+      assert_equal %w[bundle exec jekyll --version], args
+      assert_equal({ out: File::NULL }, options)
+      warn 'cannot load such file -- bigdecimal'
+      false
+    end
+
+    _stdout, stderr = capture_io do
+      error = assert_raises(SystemExit) do
+        RenderTaskHelper.stub(:system, command) { RenderTaskHelper.verify_jekyll_installed }
+      end
+      refute error.success?
+    end
+
+    assert_includes stderr, 'cannot load such file -- bigdecimal'
+    assert_includes stderr, 'Jekyll could not start'
+    refute_includes stderr, 'Add "gem'
+  end
+
+  def test_jekyll_startup_failure_stops_rendering
+    FileUtils.mkdir_p(File.join(TEMP_DIR, 'rakelib'))
+
+    RenderTaskHelper.stub(:system, false) do
+      RenderTaskHelper.stub(:run_jekyll_build, -> { flunk 'Build must not run when Jekyll cannot start' }) do
+        capture_io do
+          assert_raises(SystemExit) { render_without_stubs('rakelib') }
+        end
+      end
+    end
+  end
+
   private
 
   def create_rendered_template(helper_dir)

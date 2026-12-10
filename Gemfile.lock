@@ -13,6 +13,7 @@ PATH
   remote: .
   specs:
     adobe-comdox-exl-rake-tasks (0.6.1)
+      bigdecimal (>= 3.1, < 5.0)
       colorator (~> 1.1)
       date (~> 3.3)
       image_optim (~> 0.31)
