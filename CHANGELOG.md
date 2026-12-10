@@ -5,6 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.6.2] - 2026-12-10
+
+### Changed
+
+- **Dependencies** - Refreshed compatible runtime and development dependencies and updated the `whatsup_github` pin to `v2.1.1`; retained Minitest 5 and Jekyll's Liquid 4 requirement
+
+### Fixed
+
+- **`render`** - Declared `bigdecimal` as a runtime dependency so Jekyll's Liquid dependency can load on Ruby 3.4 and later without relying on unrelated transitive dependencies
+- **`render`** - Preserved Jekyll startup errors instead of hiding them behind a misleading instruction to install Jekyll
+
 ## [0.6.1] - 2026-11-09
 
 ### Fixed

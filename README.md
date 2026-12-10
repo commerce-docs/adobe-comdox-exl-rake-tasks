@@ -189,7 +189,7 @@ gem build adobe-comdox-exl-rake-tasks.gemspec
 ### Installing Locally
 
 ```bash
-gem install ./adobe-comdox-exl-rake-tasks-0.6.1.gem
+gem install ./adobe-comdox-exl-rake-tasks-0.6.2.gem
 ```
 
 ### Running Tests
